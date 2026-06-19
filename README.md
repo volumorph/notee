@@ -1,4 +1,4 @@
-# Notee (Blender Addon)
+# Notee (Blender Addon Blender 5.2)
 
 Simple asset note & task tracker for Blender.
 
